@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Cours : Le système d’exploitation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px 150px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1{
+            color: #27ae60;
+            text-align: center;
+            margin-bottom: 50px;
+        } 
+        h3{
+            color: rgb(64, 211, 211);
+        }
+        h2 {
+            color: #4f8bc7;
+        }
+        .section {
+            background-color: #fff;
+            padding: 20px;
+            border-left: 5px solid #27ae60;
+            margin-bottom: 20px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        ul {
+            margin-left: 20px;
+        }
+        .img-box {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .img-box img {
+            max-width: 300px;
+            border: 1px solid #ccc;
+        }
+        .activity {
+      background-color: #ffffff;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+    .correction {
+      display: none;
+      margin-top: 10px;
+      background-color: #eef6f9;
+      border-left: 4px solid #3498db;
+      padding: 10px;
+    }
+    .show-button {
+      margin-top: 10px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .show-button:hover {
+      background-color: #2980b9;
+    }
+    .filigrane {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;
+  color: #ffb6c1; /* rose clair */
+  opacity: 0.15;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+    </style>
+     <script>
+    function toggleCorrection(id) {
+      const correction = document.getElementById(id);
+      correction.style.display = correction.style.display === "none" ? "block" : "none";
+    }
+  </script>
+</head>
+<body>
+      <div class="filigrane">Hamdaoui Fethia</div>
+     <h4>Professeur: Hamdaoui Fethia</h4>
+
+    <h1>🧩 Séance 2 : Le système d’exploitation (Windows ou Linux)
+</h1>
+
+    <div class="section">
+        <h2>1. Définition</h2>
+        <p>Le <strong>système d’exploitation</strong> (ou OS pour “Operating System”) est un <strong>logiciel indispensable</strong> qui permet à un ordinateur de fonctionner correctement.</p>
+
+    <p>Il joue le rôle d’<strong>interface</strong> entre :</p>
+    <ul>
+      <li>💡 <strong>L’utilisateur</strong> (toi, quand tu utilises le clavier, la souris, etc.)</li>
+      <li>⚙️ <strong>Le matériel</strong> de l’ordinateur (écran, disque dur, processeur...)</li>
+    </ul>
+
+    <p>Grâce au système d’exploitation, tu peux lancer des applications (comme un navigateur ou un traitement de texte), enregistrer des fichiers, connecter une imprimante, etc.</p>
+
+    <p><strong>Exemples de systèmes d’exploitation :</strong> Windows, macOS, Linux, Android.</p>
+  </div>
+
+    </div>
+
+    <div class="section">
+        <h2>2. Rôles du système d’exploitation</h2>
+        <p>Le système d’exploitation (comme Windows, macOS ou Linux) est un logiciel essentiel qui remplit plusieurs fonctions importantes :</p>
+    <ul>
+      <li><strong>Faire démarrer l’ordinateur :</strong> Il initialise le matériel et prépare le système pour être utilisé.</li>
+      <li><strong>Afficher une interface :</strong> Il présente une interface graphique conviviale (bureau, icônes, menus) pour faciliter l’utilisation.</li>
+      <li><strong>Gérer les fichiers et dossiers :</strong> Il organise, stocke, lit et supprime les fichiers et dossiers sur les disques.</li>
+      <li><strong>Lancer les programmes :</strong> Il permet l’exécution des applications et assure leur bon fonctionnement.</li>
+      <li><strong>Communiquer avec le matériel :</strong> Il sert d’intermédiaire entre le matériel (clavier, imprimante, écran, etc.) et les logiciels.</li>
+    </ul>
+    </div>
+
+    <div class="section">
+        <h2>3. Exemples de systèmes d’exploitation</h2>
+        <ul>
+            <li><strong>Windows</strong> (le plus utilisé dans les écoles et bureaux)</li>
+            <li><strong>Linux</strong> (libre et gratuit, souvent utilisé pour apprendre l’informatique)</li>
+            <li><strong>macOS</strong> (utilisé sur les ordinateurs Apple)</li>
+            <li><strong>Android</strong> (sur smartphones et tablettes)</li>
+        </ul>
+        <div class="img-box">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Windows_logo_-_2021.svg/512px-Windows_logo_-_2021.svg.png" alt="Logo Windows">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/512px-Tux.svg.png" alt="Logo Linux" style="margin-left: 20px;">
+            <p><em>Logos : Windows et Linux</em></p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3: Interface Graphique (exemple : Windows)</h2>
+
+  <div class="section">
+    <h3>1. Le bureau</h3>
+    <p>Le bureau est l’écran principal affiché après le démarrage. Il contient des icônes représentant des fichiers, dossiers ou applications, ainsi que la corbeille. Il permet un accès rapide aux éléments fréquemment utilisés.</p>
+  </div>
+
+  <div class="section">
+    <h3>2. La barre des tâches</h3>
+    <p>Située généralement en bas de l’écran, elle contient :</p>
+    <ul>
+      <li>Le bouton du menu démarrer</li>
+      <li>Les icônes des applications ouvertes ou épinglées</li>
+      <li>L’heure, la date et les notifications système</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>3. Les fenêtres</h3>
+    <p>Les fenêtres permettent d'afficher et de gérer plusieurs programmes ou dossiers en même temps. Chaque fenêtre peut être réduite, agrandie ou fermée. Elles offrent une interface visuelle pour interagir avec les fichiers ou les applications.</p>
+  </div>
+
+  <div class="section">
+    <h3>4. Le menu démarrer</h3>
+    <p>Le menu démarrer donne accès aux programmes installés, aux paramètres, à la recherche, ainsi qu'à des fonctionnalités comme l’arrêt ou le redémarrage de l’ordinateur. Il constitue le centre de navigation principal.</p>
+  </div>
+
+  <p>Ces éléments permettent d’accéder facilement aux fichiers, programmes et paramètres de l’ordinateur.</p>
+</body>
+    </div>
+
+    <div class="section">
+        <h2>5. Activités pratiques</h2>
+
+  <div class="activity">
+    <h3>1. Démarrer l’ordinateur et reconnaître le système utilisé</h3>
+    <p>Allume l’ordinateur, puis identifie le système d’exploitation (Windows, macOS, Linux...).</p>
+    <button class="show-button" onclick="toggleCorrection('corr1')">Afficher la correction</button>
+    <div class="correction" id="corr1">
+      <p>Une fois l’ordinateur démarré, regarde l’écran de bienvenue ou le logo affiché :</p>
+      <ul>
+        <li><strong>Windows :</strong> logo Windows avec barre de chargement</li>
+        <li><strong>macOS :</strong> pomme Apple et fond gris ou noir</li>
+        <li><strong>Linux :</strong> peut varier (Ubuntu, Fedora...) avec leur propre logo</li>
+      </ul>
+    </div>
+  </div>
+  <div class="activity">
+    <h3>2. Ouvrir le menu Démarrer et lancer une application</h3>
+    <p>Clique sur le bouton Démarrer, puis ouvre un programme comme "Calculatrice" ou "Bloc-notes".</p>
+    <button class="show-button" onclick="toggleCorrection('corr2')">Afficher la correction</button>
+    <div class="correction" id="corr2" style="display:none;">
+      <ul>
+        <li>Clique sur le bouton <strong>Démarrer</strong> en bas à gauche.</li>
+        <li>Fais défiler ou utilise la <strong>recherche</strong> pour trouver une application (ex : Calculatrice).</li>
+        <li>Clique sur l'application pour la lancer.</li>
+      </ul>
+    </div>
+  </div>
+
+  
+
+  
+
+  <div class="activity">
+    <h3>3. Éteindre ou redémarrer l’ordinateur</h3>
+    <p>Utilise le menu Démarrer pour éteindre ou redémarrer l’ordinateur correctement.</p>
+    <button class="show-button" onclick="toggleCorrection('corr5')">Afficher la correction</button>
+    <div class="correction" id="corr5" style="display:none;">
+      <ul>
+        <li>Clique sur le <strong>menu Démarrer</strong>.</li>
+        <li>Clique sur le bouton <strong>Alimentation</strong> (icône en forme de cercle avec une barre).</li>
+        <li>Choisis <strong>Arrêter</strong> ou <strong>Redémarrer</strong>.</li>
+      </ul>
+    </div>
+    <div class="activity">
+  <h3>9. Identifier les éléments de l’interface graphique</h3>
+  <p>Observe ton écran et nomme les différentes parties visibles (bureau, menu démarrer, corbeille, barre des tâches…).</p>
+  <button class="show-button" onclick="toggleCorrection('corr10')">Afficher la correction</button>
+  <div class="correction" id="corr10" style="display:none;">
+    <ul>
+      <li><strong>Bureau :</strong> espace principal contenant des icônes.</li>
+      <li><strong>Corbeille :</strong> icône pour les fichiers supprimés.</li>
+      <li><strong>Menu Démarrer :</strong> accès aux programmes et réglages.</li>
+      <li><strong>Barre des tâches :</strong> en bas de l’écran avec les applications ouvertes.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="activity">
+  <h3>10. Utiliser l’explorateur de fichiers</h3>
+  <p>Ouvre l’explorateur de fichiers et navigue dans les dossiers “Documents”, “Images”, ou “Téléchargements”.</p>
+  <button class="show-button" onclick="toggleCorrection('corr11')">Afficher la correction</button>
+  <div class="correction" id="corr11" style="display:none;">
+    <ul>
+      <li>Clique sur l’<strong>icône de dossier</strong> dans la barre des tâches (Explorateur de fichiers).</li>
+      <li>Dans le menu à gauche, clique sur <strong>Documents</strong>, <strong>Images</strong> ou <strong>Téléchargements</strong>.</li>
+      <li>Observe les fichiers et dossiers à l’intérieur.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="activity">
+  <h3>11. Accéder aux paramètres système</h3>
+  <p>Utilise le menu Démarrer pour ouvrir les paramètres du système et découvrir les options disponibles.</p>
+  <button class="show-button" onclick="toggleCorrection('corr12')">Afficher la correction</button>
+  <div class="correction" id="corr12" style="display:none;">
+    <ul>
+      <li>Clique sur le <strong>menu Démarrer</strong>.</li>
+      <li>Choisis <strong>Paramètres</strong> (icône en forme de roue dentée).</li>
+      <li>Découvre les catégories : <em>Système, Périphériques, Réseau, Personnalisation…</em></li>
+      <li>Par exemple, clique sur <strong>Personnalisation</strong> pour changer l’arrière-plan du bureau.</li>
+    </ul>
+  </div>
+</div>
+
+  </div><br><br>
+
+  
+    
+    
+        <a href="lecon1.html">Séance 1 : Composants de l’ordinateur</a><br>
+        <a href="lecon3.html">Séance 3 : Organisation des fichiers</a><br>
+        <a href="lecon4.html">Séance 4 : Sécurité informatique de base</a><br>
+                <a href="evaluation.html">Évaluation – Synthèse Informatique<br></a>
+
+</body>
+</html>
+

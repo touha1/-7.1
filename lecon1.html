@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Cours : Les composants de l'ordinateur</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 100px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1{
+            text-align: center;
+            margin-bottom: 70px;
+            color: #3498db;
+        }
+         h2 {
+            color: #a35764;
+        }
+        h3{
+            color: #2e7d32;
+        }
+        strong{
+            color: #2e7d32;
+        }
+        .section {
+            background-color: #fff;
+            padding: 20px;
+            border-left: 5px solid #3498db;
+            margin-bottom: 20px;
+            margin-left: 70px;
+            margin-right: 70px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        ul {
+            margin-left: 20px;
+        }
+        .illustration {
+            margin-top: 15px;
+            text-align: center;
+        }
+        .illustration img {
+            max-width: 80%;
+            height: auto;
+            border: 1px solid #ccc;
+            padding: 5px;
+        }
+        img{
+            width: 500px;
+            margin: 50px;
+        }
+        .correction {
+      display: none;
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #e8f5e9;
+      border-left: 4px solid #2e7d32;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 12px;
+      margin: 10px 0;
+      background-color: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+      background-color: white;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #ecf0f1;
+    }
+    .filigrane {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;
+  color: #ffb6c1; /* rose clair */
+  opacity: 0.15;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+  </style>
+  <script>
+    function toggleCorrection(id) {
+      const element = document.getElementById(id);
+      element.style.display = (element.style.display === "none") ? "block" : "none";
+    }
+  </script>
+</head>
+
+<body>
+      <div class="filigrane">Hamdaoui Fethia</div>
+     <h4>Professeur: Hamdaoui Fethia</h4>
+
+    <h1>🧩 Séance 1 : Les composants de l’ordinateur
+</h1>
+    
+
+    <div class="section">
+        <h2>1. Qu’est-ce qu’un ordinateur ?</h2>
+
+    <p>Un <strong>ordinateur</strong> est une machine électronique conçue pour <strong>recevoir, stocker, traiter et restituer des informations</strong> sous forme de données numériques. Il est capable d’exécuter des instructions très rapidement et avec précision.</p>
+
+    <p>Il se compose de deux grandes parties complémentaires :</p>
+
+    <h2>🔧 Le matériel (hardware)</h2>
+    <p>Ce sont les <strong>éléments physiques</strong> de l’ordinateur, c’est-à-dire tout ce que l’on peut voir et toucher.</p>
+    <ul>
+      <li>L’unité centrale (boîtier, processeur, carte mère…)</li>
+      <li>Les périphériques : écran, clavier, souris, imprimante, etc.</li>
+      <li>Les composants de stockage : disque dur, mémoire vive (RAM)</li>
+    </ul>
+
+    <h2>💾 Le logiciel (software)</h2>
+    <p>Ce sont les <strong>programmes</strong> qui permettent à l’ordinateur de fonctionner et d’exécuter des tâches spécifiques.</p>
+    <ul>
+      <li>Le système d’exploitation (ex. : Windows, Linux, macOS)</li>
+      <li>Les applications : traitement de texte, navigateur web, jeux, etc.</li>
+    </ul>
+
+    <p>➡️ Le logiciel donne des ordres au matériel pour accomplir des actions.</p>
+    </div>
+
+    <div class="section">
+        <h2>2. Les composants matériels (hardware)</h2>
+        
+    <li><strong>1. Carte mère :</strong> C’est la pièce centrale qui relie tous les composants internes entre eux.</li>
+    <li><strong>2. Microprocesseur (CPU) :</strong> C’est le cerveau de l’ordinateur, il exécute les instructions et les calculs.</li>
+    <li><strong>3. Mémoire vive (RAM) :</strong> Sert à stocker temporairement les données pendant le fonctionnement de l’ordinateur.</li>
+    <li><strong>4. Cartes d’extension :</strong> Composants insérés dans la carte mère pour ajouter des fonctions (graphique, son, réseau...).</li>
+    <li><strong>5. Ports d’extension :</strong> Connecteurs permettant de brancher des cartes d’extension supplémentaires.</li>
+    <li><strong>6. Lecteur de disquette :</strong> Ancien périphérique servant à lire les disquettes magnétiques.</li>
+    <li><strong>7. Disque dur (HDD) :</strong> Dispositif de stockage principal de l’ordinateur (données, logiciels, système).</li>
+    <li><strong>8. Lecteur CD/DVD :</strong> Permet de lire ou graver des disques optiques (CD, DVD).</li>
+    <li><strong>9. Bloc d’alimentation :</strong> Alimente électriquement tous les composants de l’ordinateur.</li>
+    <li><strong>10. Écran :</strong> Affiche les informations et les images générées par l’ordinateur.</li>
+    <li><strong>11. Clavier :</strong> Sert à saisir du texte et des commandes via les touches.</li>
+    <li><strong>12. Souris :</strong> Permet de déplacer un curseur et de cliquer dans l’interface graphique.</li>
+
+
+        <div class="illustration">
+            <img src="constitution-ordinateur.svg" alt="Schéma composants de l'ordinateur">
+            <p><em>Illustration : composants matériels de l’ordinateur</em></p>
+        </div><br><br>
+   <table>
+        <h3>Périphériques d'un ordinateur:</h3>
+        <p>Les périphériques d’un ordinateur sont tous les appareils externes qui sont connectés à l’unité centrale pour ajouter des fonctions (comme l’entrée ou la sortie de données). Ils se classent généralement en trois catégories : périphériques d'entrée, de sortie, et d'entrée/sortie.</p>
+        <thead>
+            <tr>
+                <th>Type</th>
+                <th>Exemples</th>
+            </tr>
+        
+            <tr>
+                <td>Périphériques d'entrée</td>
+                <td>Clavier, Souris, Scanner, Microphone, Webcam</td>
+            </tr>
+            <tr>
+                <td>Périphériques de sortie</td>
+                <td>Écran, Imprimante, haut-parleurs, Casque audio</td>
+            </tr>
+            <tr>
+                <td>Périphériques d'entrée/sortie</td>
+                <td>Écran tactile, Clé USB, Disque dur externe, Imprimante multifonction</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    </div>
+    <div class="section">
+       <h2>💾 3. Les logiciels (software)</h2>
+
+<p>Les logiciels sont des programmes informatiques qui permettent à l’ordinateur d’exécuter différentes tâches. Ils donnent des instructions au matériel (hardware) pour réaliser des actions.</p>
+
+<h3>🖥️ Système d’exploitation </h3>
+<p>Le système d’exploitation est le logiciel principal qui permet de faire fonctionner l’ordinateur. Il sert d’interface entre l’utilisateur, les applications et le matériel.</p>
+<h2>💡 Explication : Le rôle du système d’exploitation</h2>
+
+<p>
+  Le <strong>système d’exploitation</strong> (ou <em>Operating System</em>) est le <strong>logiciel principal</strong> qui permet à un ordinateur de fonctionner. Il est essentiel, car sans lui, l’ordinateur ne pourrait pas être utilisé.
+</p>
+
+<h3>🔗 Un lien entre trois éléments</h3>
+<p>Le système d’exploitation agit comme une <strong>interface</strong> entre :</p>
+<ul>
+  <li>👤 <strong>L’utilisateur</strong> (toi !)</li>
+  <li>📦 <strong>Les applications</strong> (logiciels comme Word, navigateur web, jeux…)</li>
+  <li>🔧 <strong>Le matériel</strong> (écran, clavier, disque dur, souris…)</li>
+</ul>
+
+<h3>🧠 Comment ça fonctionne ?</h3>
+<p>Il joue le rôle de <strong>traducteur</strong> ou de <strong>chef d’orchestre</strong> : il fait communiquer les logiciels et le matériel pour répondre aux actions de l’utilisateur.</p>
+
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>L’utilisateur…</th>
+      <th>Le système d’exploitation…</th>
+      <th>Et le matériel/applications…</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🖱️ Clique sur une icône</td>
+      <td>Comprend l’action et l’interprète</td>
+      <td>Ouvre l’application demandée</td>
+    </tr>
+    <tr>
+      <td>⌨️ Tape un texte</td>
+      <td>Reçoit les touches appuyées</td>
+      <td>L’application affiche le texte</td>
+    </tr>
+    <tr>
+      <td>🎮 Lance un jeu</td>
+      <td>Gère les ressources (mémoire, affichage, son…)</td>
+      <td>Le jeu s’exécute correctement</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<p><strong>Exemples de systèmes d’exploitation :</strong></p>
+<ul>
+  <li>💻 <strong>Windows</strong> (Microsoft)</li>
+  <li>🐧 <strong>Linux</strong> (Ubuntu, Debian, Fedora...)</li>
+  <li>🍏 <strong>macOS</strong> (Apple)</li>
+</ul>
+
+<h3>📦 Applications (programmes ou logiciels applicatifs)</h3>
+<p>
+  Les <strong>applications</strong> sont des programmes que l’on utilise pour faire des tâches précises, comme <em>écrire un texte</em>, <em>aller sur internet</em> ou <em>jouer</em>.
+</p>
+
+<p><strong>Exemples d'applications :</strong></p>
+<ul>
+  <li>📝 <strong>Traitement de texte</strong> (ex. : Word, LibreOffice Writer)</li>
+  <li>🌐 <strong>Navigateur web</strong> (ex. : Chrome, Firefox, Safari)</li>
+  <li>🎮 <strong>Jeux vidéo</strong></li>
+  <li>🧮 <strong>Calculatrice</strong></li>
+  <li>📧 <strong>Client de messagerie</strong> (ex. : Outlook, Thunderbird)</li>
+</ul>
+ <h3>✅ En résumé</h3>
+<p>
+  Le système d’exploitation est <strong>indispensable</strong>.  
+  Il permet à tous les composants (matériel et logiciel) de <strong>travailler ensemble</strong> pour que tu puisses utiliser ton ordinateur facilement.
+</p>
+
+<ul>
+  <li>Il gère les fichiers, la mémoire, les périphériques et les processus.</li>
+  <li>Il permet d’installer et d’utiliser d’autres logiciels (appelés "applications").</li>
+  <li>Il offre une interface graphique pour faciliter l’utilisation (fenêtres, icônes, menus...).</li>
+</ul>
+    </div>
+
+    <div class="section">
+        <h2>4. Activités </h2>
+
+  
+
+  <h3>🧠 A. Relier chaque composant à sa fonction</h3>
+  <p>Associez chaque composant à sa fonction :</p>
+
+  <table>
+    <tr>
+      <th>Composant</th>
+      <th>Fonction</th>
+    </tr>
+    <tr>
+      <td>1. Clavier</td>
+      <td>A. Affiche les images</td>
+    </tr>
+    <tr>
+      <td>2. Écran</td>
+      <td>B. Contrôle les déplacements</td>
+    </tr>
+    <tr>
+      <td>3. Souris</td>
+      <td>C. Saisie de texte</td>
+    </tr>
+  </table>
+
+  <a class="btn" onclick="toggleCorrection('corr2')">Afficher/masquer la correction</a>
+  <div class="correction" id="corr2">
+    <ul>
+      <li>1 → C : Clavier → saisie de texte</li>
+      <li>2 → A : Écran → affiche les images</li>
+      <li>3 → B : Souris → déplace le curseur</li>
+    </ul>
+  </div>
+
+  <h3>🎤 B. Question orale ou mini quiz</h3>
+  <p>Pose ces questions à l’oral ou en quiz :</p>
+  <ul>
+    <li>Quel est le rôle du système d’exploitation ?</li>
+    <li>Donne un exemple de logiciel.</li>
+    <li>Quel composant permet d’afficher l’image ?</li>
+  </ul>
+
+  <a class="btn" onclick="toggleCorrection('corr3')">Afficher/masquer la correction</a>
+  <div class="correction" id="corr3">
+    <ul>
+      <li>Le système d’exploitation permet d’utiliser l’ordinateur et de gérer les applications.</li>
+      <li>Exemples : navigateur web, traitement de texte, jeu vidéo.</li>
+      <li>L’écran (ou moniteur) permet d’afficher les images.</li>
+    </ul>
+  </div>
+
+  <h3>✅ C. Vrai ou Faux ?</h3>
+  <p>Lisez chaque affirmation et cochez si elle est vraie ou fausse :</p>
+
+  <ul>
+    <li>🔲 Le clavier est un logiciel. <em>(  )</em></li>
+    <li>🔲 Windows est un système d’exploitation. <em>(  )</em></li>
+    <li>🔲 La RAM est une mémoire temporaire. <em>(  )</em></li>
+    <li>🔲 L’écran sert à taper du texte. <em>(  )</em></li>
+  </ul>
+
+  <a class="btn" onclick="toggleCorrection('corr4')">Afficher/masquer la correction</a>
+  <div class="correction" id="corr4">
+    <ul>
+      <li>❌ Faux : Le clavier est un matériel.</li>
+      <li>✅ Vrai : Windows est un système d’exploitation.</li>
+      <li>✅ Vrai : La RAM est une mémoire temporaire.</li>
+      <li>❌ Faux : L’écran sert à afficher les informations.</li>
+    </ul>
+    
+  </div>
+  <!-- 🧠 D. Complétez les phrases -->
+<h3>🧠 D. Complétez les phrases</h3>
+<p>Utilise les mots suivants pour compléter les phrases : <strong>CPU</strong>, <strong>RAM</strong>, <strong>Logiciel</strong>, <strong>Disque dur</strong>.</p>
+
+<ol>
+  <li>Le __________ est le cerveau de l’ordinateur.</li>
+  <li>La __________ sert à stocker temporairement les données pendant l’exécution.</li>
+  <li>Un __________ est un programme utilisé pour réaliser une tâche spécifique.</li>
+  <li>Le __________ permet de conserver les données même quand l’ordinateur est éteint.</li>
+</ol>
+
+<a class="btn" onclick="toggleCorrection('corr5')">Afficher/masquer la correction</a>
+<div class="correction" id="corr5">
+  <ol>
+    <li>✅ CPU</li>
+    <li>✅ RAM</li>
+    <li>✅ Logiciel</li>
+    <li>✅ Disque dur</li>
+  </ol>
+</div>
+
+
+<!-- 🧠 E. Classer les éléments -->
+<h3>🧠 E. Classer les éléments : Matériel ou Logiciel ?</h3>
+<p>Classe chaque élément dans la bonne catégorie :</p>
+
+<ul>
+  <li>1. Clavier</li>
+  <li>2. Windows</li>
+  <li>3. Disque dur</li>
+  <li>4. Navigateur web</li>
+</ul>
+
+<a class="btn" onclick="toggleCorrection('corr6')">Afficher/masquer la correction</a>
+<div class="correction" id="corr6">
+  <p><strong>Matériel :</strong> Clavier, Disque dur</p>
+  <p><strong>Logiciel :</strong> Windows, Navigateur web</p>
+</div>
+
+
+<!-- 🧠 F. QCM -->
+<h3>🧠 F. QCM – Choisis la bonne réponse</h3>
+<p>Pour chaque question, coche la bonne réponse :</p>
+
+<ol>
+  <li>
+    Quel composant exécute les calculs ?
+    <ul>
+      <li>🔲 Écran</li>
+      <li>🔲 Disque dur</li>
+      <li>🔲Processeur (CPU)</li>
+    </ul>
+  </li>
+  <li>
+    Quelle est la fonction de la RAM ?
+    <ul>
+      <li>🔲 Stocker des données définitivement</li>
+      <li>🔲 Mémoriser temporairement les données</li>
+      <li>🔲 Afficher les images</li>
+    </ul>
+  </li>
+</ol>
+
+<a class="btn" onclick="toggleCorrection('corr7')">Afficher/masquer la correction</a>
+<div class="correction" id="corr7">
+  <ol>
+    <li>✅ Le processeur exécute les calculs.</li>
+    <li>✅ La RAM sert à mémoriser temporairement les données.</li>
+  </ol>
+</div>
+
+
+<!-- 🧠 G. Relier logiciel ou matériel -->
+<h3>🧠 G. Associer : Logiciel ou Matériel</h3>
+<p>Indique si chaque élément est un logiciel ou un matériel :</p>
+
+<table>
+  <tr><th>Élément</th><th>Catégorie</th></tr>
+  <tr><td> Clavier</td><td> </td></tr>
+  <tr><td> macOS</td><td> </td></tr>
+  <tr><td> Souris</td><td> </td></tr>
+  <tr><td> Traitement de texte</td><td> </td></tr>
+</table>
+
+<a class="btn" onclick="toggleCorrection('corr8')">Afficher/masquer la correction</a>
+<div class="correction" id="corr8">
+ <table>
+  <tr><th>Élément</th><th>Catégorie</th></tr>
+  <tr><td> Clavier</td><td> Logiciel</td></tr>
+  <tr><td> macOS</td><td>  Matériel</td></tr>
+  <tr><td> Souris</td><td> Logiciel</td></tr>
+  <tr><td> Traitement de texte</td><td> Logiciel</td></tr>
+</table>
+</div>
+
+  <br><br><br><br>
+   <a href="lecon2.html">Séance 2 : Le système d’exploitation</a><br>
+        <a href="lecon3.html">Séance 3 : Organisation des fichiers</a><br>
+        <a href="lecon4.html">Séance 4 : Sécurité informatique de base</a><br>
+        <a href="evaluation.html">Évaluation – Synthèse Informatique<br>7ᵉ année de base</a>
+</body>
+</html>

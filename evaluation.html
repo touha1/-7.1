@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>Évaluation – Synthèse Informatique 7ème année (avec corrections)</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #fafafa;
+    color: #222;
+  }
+  h1 {
+    color: #2d3436;
+    text-align: center;
+  }
+  h2 {
+    color: #0984e3;
+    border-bottom: 2px solid #0984e3;
+    padding-bottom: 5px;
+    margin-top: 40px;
+  }
+  .question {
+    margin-top: 20px;
+  }
+  .qcm label {
+    display: block;
+    margin: 6px 0;
+    cursor: pointer;
+  }
+  textarea {
+    width: 100%;
+    height: 60px;
+    margin-top: 8px;
+    font-size: 14px;
+    padding: 8px;
+    resize: vertical;
+  }
+  ol {
+    padding-left: 20px;
+  }
+
+  .instructions {
+    font-style: italic;
+    margin-bottom: 10px;
+    color: #636e72;
+  }
+  .answer-space {
+    border: 1px solid #b2bec3;
+    border-radius: 4px;
+    padding: 10px;
+    min-height: 40px;
+    margin-top: 6px;
+    background-color: #dfe6e9;
+  }
+  .corrections {
+    background-color: #dff9fb;
+    border-left: 4px solid #00cec9;
+    padding: 10px 15px;
+    margin-top: 10px;
+    display: none;
+    white-space: pre-wrap;
+  }
+  .btn-corr {
+    margin-top: 30px;
+    background-color: #0984e3;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  .btn-corr:hover {
+    background-color: #74b9ff;
+  }
+  .filigrane {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;
+  color: #ffb6c1; /* rose clair */
+  opacity: 0.15;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+</style>
+</head>
+<body>
+      <div class="filigrane">Hamdaoui Fethia</div>
+     <h4>Professeur: Hamdaoui Fethia</h4>
+
+<h1>Évaluation – Synthèse Informatique<br>7ᵉ année de base</h1>
+<p><strong>Durée :</strong> 45 minutes</p>
+
+<h2>Partie 1 : Questions à choix multiples (QCM)</h2>
+<p class="instructions">Coche la bonne réponse (1 point par question)</p>
+
+<div class="question qcm">
+  <p>1. Que représente un dossier ?</p>
+  <label><input type="radio" name="q1" /> Une image</label>
+  <label><input type="radio" name="q1" /> Une boîte pour ranger les fichiers</label>
+  <label><input type="radio" name="q1" /> Un fichier caché</label>
+  <label><input type="radio" name="q1" /> Un virus informatique</label>
+  <div class="corrections"><strong>Correction :</strong> Une boîte pour ranger les fichiers</div>
+</div>
+
+<div class="question qcm">
+  <p>2. Le fichier <code>musique.mp3</code> est :</p>
+  <label><input type="radio" name="q2" /> Un fichier texte</label>
+  <label><input type="radio" name="q2" /> Une image</label>
+  <label><input type="radio" name="q2" /> Un fichier audio</label>
+  <label><input type="radio" name="q2" /> Un dossier</label>
+  <div class="corrections"><strong>Correction :</strong> Un fichier audio</div>
+</div>
+
+<div class="question qcm">
+  <p>3. Un mot de passe sécurisé doit :</p>
+  <label><input type="radio" name="q3" /> Avoir ton prénom</label>
+  <label><input type="radio" name="q3" /> Être court et facile</label>
+  <label><input type="radio" name="q3" /> Mélanger lettres, chiffres et symboles</label>
+  <label><input type="radio" name="q3" /> Être le même pour tout</label>
+  <div class="corrections"><strong>Correction :</strong> Mélanger lettres, chiffres et symboles</div>
+</div>
+
+<div class="question qcm">
+  <p>4. Un antivirus sert à :</p>
+  <label><input type="radio" name="q4" /> Classer les dossiers</label>
+  <label><input type="radio" name="q4" /> Écouter de la musique</label>
+  <label><input type="radio" name="q4" /> Protéger l’ordinateur des virus</label>
+  <label><input type="radio" name="q4" /> Changer le fond d’écran</label>
+  <div class="corrections"><strong>Correction :</strong> Protéger l’ordinateur des virus</div>
+</div>
+
+<h2>Partie 2 : Questions ouvertes</h2>
+<p class="instructions">Réponds en une ou deux phrases. (2 points par question)</p>
+
+<div class="question">
+  <p>5. Cite deux extensions de fichier et explique à quoi elles servent.</p>
+  <textarea placeholder="Ta réponse ici..."></textarea>
+  <div class="corrections"><strong>Correction :</strong> Exemples : <br>• <code>.docx</code> : document texte (Word)<br>• <code>.jpg</code> : image<br>• <code>.mp3</code> : fichier audio</div>
+</div>
+
+<div class="question">
+  <p>6. Pourquoi est-il important de faire une sauvegarde de ses documents ?</p>
+  <textarea placeholder="Ta réponse ici..."></textarea>
+  <div class="corrections"><strong>Correction :</strong> Pour éviter de perdre ses documents en cas de panne, suppression accidentelle ou virus.</div>
+</div>
+
+<h2>Partie 3 : Activité pratique (sur ordinateur)</h2>
+<p class="instructions">(À réaliser en salle informatique ou décrire sur papier) (6 points)</p>
+<ol>
+  <li>Sur le bureau, crée un dossier nommé <strong>Mon travail</strong>.</li>
+  <li>Dans ce dossier, crée un sous-dossier appelé <strong>Devoirs</strong>.</li>
+  <li>Crée un fichier texte nommé <code>Exercice1.txt</code> dans <strong>Devoirs</strong>.</li>
+  <li>Renomme ce fichier en <code>Correction1.txt</code>.</li>
+  <li>Copie le fichier dans un nouveau dossier <strong>Copies</strong> que tu créeras aussi dans <strong>Mon travail</strong>.</li>
+  <li>Supprime le fichier original dans <strong>Devoirs</strong>.</li>
+</ol>
+<div class="corrections"><strong>Correction attendue :</strong> L’élève doit savoir créer des dossiers, créer et renommer un fichier, copier un fichier dans un autre dossier, et supprimer un fichier.</div>
+
+<button class="btn-corr" onclick="toggleCorrections()">Afficher / Masquer corrections</button>
+
+<script>
+  function toggleCorrections() {
+    const corrections = document.querySelectorAll('.corrections');
+    corrections.forEach(div => {
+      if(div.style.display === 'block') {
+        div.style.display = 'none';
+      } else {
+        div.style.display = 'block';
+      }
+    });
+  }
+</script><br><br>
+        <a href="lecon1.html">Séance 1 : Composants de l’ordinateur</a><br>
+        <a href="lecon2.html">Séance 2 : Le système d’exploitation</a><br>
+        <a href="lecon3.html">Séance 3 : Organisation des fichiers</a><br>
+        <a href="lecon4.html">Séance 4 : Sécurité informatique de base</a><br>
+
+</body>
+</html>
